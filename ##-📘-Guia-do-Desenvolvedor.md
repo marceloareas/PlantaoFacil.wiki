@@ -7,12 +7,12 @@
 3° Para inicializar o projeto é necessário rodar o comando:
 ```bash
 docker compose watch ou docker compose build
-
+```
 4° A cada fase de testes é necessário reiniciar o container do docker.
 Para isso basta rodar o comando:
 ```bash
 docker compose restart
-
+```
 Na raíz do projeto há o docker-compose.yml onde é possível ver/alterar os parâmetros do docker.
 
 🎨 Para alterar o frontend:
@@ -77,6 +77,7 @@ def get_escala_do_dia…
 O banco de dados utilizado é o PostgreSQL, onde a conexão é feita através do backend e instalado a partir da configuração do docker.
 O modelo do banco se segue abaixo:
 
+```mermaid
 erDiagram
     USERS {
         int id PK
